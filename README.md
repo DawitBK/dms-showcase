@@ -2,13 +2,13 @@
 
 A multi-tenant platform for the whole life of an organisation's documents: capture, classification, versioning, approval, e-signing, archive, retention, legal hold and certified disposal, plus a correspondence module for incoming and outgoing letters.
 
-> **This is the public showcase.** It holds the write-up, screenshots and a live demo. The source code is private; see [Source access](#source-access).
+> **This is the public showcase.** It holds the write-up, screenshots and a live demo. The source code is private; see [Source access](#source-access). A company-neutral edition of the same code is public: [dms-saas](https://github.com/DawitBK/dms-saas).
 
 | | |
 |---|---|
 | **What it is** | Document, records and correspondence management as a modular monolith |
 | **Stack** | TypeScript, Express 5, Next.js 16 (React 19), PostgreSQL, Redis and BullMQ, Socket.IO, MinIO, Meilisearch |
-| **Quality** | 1,639 automated tests in 116 suites (test report generated and checked in CI), Playwright end-to-end specs, live verifiers that run against a real database |
+| **Quality** | 1,786 automated tests in 125 suites (test report generated and checked in CI), Playwright end-to-end specs, live verifiers that run against a real database |
 | **Live demo** | [Open it from the portfolio](https://dawitbkportfolio.vercel.app/#demos), which shows whether the demo server is online and has the sandbox login |
 | **My role** | Architect and lead engineer: requirements, design, build, deployment and verification |
 
@@ -72,7 +72,7 @@ flowchart LR
 
 ## Quality and operations
 
-- 1,639 automated tests (Jest and Vitest), Playwright end-to-end specs, and live verifiers that run against a running backend and a real database to prove behaviour unit tests cannot reach.
+- 1,786 automated tests (Jest and Vitest), Playwright end-to-end specs, and live verifiers that run against a running backend and a real database to prove behaviour unit tests cannot reach.
 - Forward SQL migrations, each with a down script, and a documented expand and contract approach for shipping changes once real users depend on the system.
 - A written requirements set, a permission and scope matrix, a disaster recovery runbook, deployment runbooks, a TLS hardening guide, and a manual end-to-end retest checklist of 252 cases across 26 sheets.
 - Releases are signed, preflight-checked and backed up first, with rollback.
